@@ -1,0 +1,22 @@
+{
+  "source": "Open-Meteo Historical Weather API (ERA5 reanalysis)",
+  "location": {
+    "name": "Aswan",
+    "lat": 24.0889,
+    "lon": 32.8998
+  },
+  "period": [
+    "2015-01-01",
+    "2024-12-31"
+  ],
+  "rows": 3653,
+  "missing_per_column": {
+    "time": 0,
+    "temperature_2m_max": 0,
+    "temperature_2m_min": 0,
+    "precipitation_sum": 0,
+    "wind_speed_10m_max": 0
+  },
+  "fetched_at_utc": "2026-12-02T07:20:03+00:00",
+  "note": "Reanalysis grid data, not station measurements."
+}
